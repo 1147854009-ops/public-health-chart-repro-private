@@ -1,0 +1,29 @@
+MIT License
+
+Copyright (c) 2026 Manuscript authors (identity withheld in anonymous peer-review copy)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original evaluation and verification software in this package and
+associated documentation files applicable to that software (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Scope: this licence applies only to the original evaluation/verification
+script verify.py; it does not license the underlying chart reader, raw
+source materials, individual data, aggregate datasets, third-party content,
+dependencies or software not included. It neither grants rights to
+third-party sources nor alters their respective licence terms.
+

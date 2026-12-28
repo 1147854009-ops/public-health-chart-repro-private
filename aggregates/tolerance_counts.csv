@@ -1,0 +1,7 @@
+cohort,tolerance_pct,disclosed,matched,withheld_excluded,original_correct,tick_only_correct,joint_correct,newly_within,crossed_out
+original_351_400,1,1326,1308,1,1189,1198,1247,49,0
+original_351_400,5,1326,1308,1,1271,1281,1293,12,0
+original_351_400,10,1326,1308,1,1291,1301,1306,5,0
+later_551_581,1,1002,984,1,911,918,967,49,0
+later_551_581,5,1002,984,1,969,970,984,14,0
+later_551_581,10,1002,984,1,977,978,984,6,0

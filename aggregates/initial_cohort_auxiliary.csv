@@ -1,0 +1,6 @@
+arm,truth_cells,issued,matched_return,correct,within_10p_pct,severe,wrong_sign,unsupported_positions,withheld_returns
+original,1326,1308,1308,1291,97.3604826546003,0,0,0,0
+joint_scale,1326,1308,1308,1306,98.49170437405732,0,0,0,0
+tick_only,1326,1308,1308,1301,98.11463046757164,0,0,0,0
+geometry,1326,1308,1308,1276,96.22926093514329,0,0,0,0
+joint_plus_slot,1326,1321,1315,1308,98.64253393665159,5,0,6,0
