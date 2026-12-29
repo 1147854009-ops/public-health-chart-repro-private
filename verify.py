@@ -191,5 +191,7 @@ for q in assets:
 require(len({q['input_id']for q in fingers})==15,'duplicate private fingerprint ID')
 for q in fingers:require(q['distributed']=='no'and re.fullmatch('[0-9a-f]{64}',q['sha256'])is not None and int(q['bytes'])>0,'invalid withheld input fingerprint')
 print(f'PASS | {checks} total checks | 6 precision strata, 2 tolerance/count matrices, 7 external transfer summaries, 219 external official asset fingerprints, 15 withheld input fingerprints')
-print('External source-level arithmetic is checked; independent source annotation, all raw image predictions and the full empirical curve are outside this package.')
+print('External source-level arithmetic is checked. Independent source annotation and all raw image predictions remain excluded. The added main verifier reconstructs the exact Fig 4 marginal curves.')
+
+
 

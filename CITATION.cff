@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If this work becomes available, cite the associated manuscript and verified archive identifier."
+title: "Joint axis and bar-label calibration for numerical transcription of public-health bar charts: aggregate numerical verification companion"
+type: dataset
+authors:
+  - name: "Anonymous manuscript authors"
+version: "1.1-candidate"
+

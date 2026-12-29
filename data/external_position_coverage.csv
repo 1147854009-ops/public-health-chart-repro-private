@@ -1,0 +1,22 @@
+source,arm,disclosed,common_nonzero,correct5,correct10,MARE_recomputable,underlying_image_inference_replayed
+oecd_2025,original,442,307,273,283,figure aggregate only,no
+oecd_2025,ticks,442,307,285,295,figure aggregate only,no
+oecd_2025,joint,442,307,256,288,figure aggregate only,no
+scotland_2024,original,278,275,271,274,yes,no
+scotland_2024,ticks,278,275,272,275,yes,no
+scotland_2024,joint,278,275,273,275,yes,no
+scotland_2025,original,279,254,247,248,yes,no
+scotland_2025,ticks,279,254,247,248,yes,no
+scotland_2025,joint,279,254,253,253,yes,no
+canada_2025_2026,original,336,318,291,306,yes,no
+canada_2025_2026,ticks,336,318,305,314,yes,no
+canada_2025_2026,joint,336,318,305,314,yes,no
+wales_2025_2026,original,10,10,10,10,yes,no
+wales_2025_2026,ticks,10,10,10,10,yes,no
+wales_2025_2026,joint,10,10,10,10,yes,no
+hse_2022_2024,original,988,925,812,876,yes,no
+hse_2022_2024,ticks,988,925,875,912,yes,no
+hse_2022_2024,joint,988,925,875,912,yes,no
+ukhsa_2024_2026,original,407,359,310,333,yes,no
+ukhsa_2024_2026,ticks,407,359,319,336,yes,no
+ukhsa_2024_2026,joint,407,359,318,335,yes,no

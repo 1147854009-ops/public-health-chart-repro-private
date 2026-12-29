@@ -1,0 +1,180 @@
+{
+  "replayed_charts": 226,
+  "position_counts": {
+    "initial": 1326,
+    "later": 1002
+  },
+  "arm_replay_parity": 678,
+  "max_abs_mark_discrepancy": 7.958078640513122e-13,
+  "all_main_counts_MARE_bootstrap_parity": true,
+  "arm_metrics": {
+    "initial": {
+      "original": {
+        "correct1": 1189,
+        "correct5": 1271,
+        "correct10": 1291,
+        "returned": 1308,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.5212647062330126,
+        "extra": 0,
+        "suppressed_returns": 0
+      },
+      "tick_only": {
+        "correct1": 1198,
+        "correct5": 1281,
+        "correct10": 1301,
+        "returned": 1308,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.3790568079140666,
+        "extra": 0,
+        "suppressed_returns": 0
+      },
+      "joint_scale": {
+        "correct1": 1247,
+        "correct5": 1293,
+        "correct10": 1306,
+        "returned": 1308,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.2449901691843926,
+        "extra": 0,
+        "suppressed_returns": 0
+      }
+    },
+    "later": {
+      "original": {
+        "correct1": 911,
+        "correct5": 969,
+        "correct10": 977,
+        "returned": 984,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.3263654969427301,
+        "extra": 0,
+        "suppressed_returns": 0
+      },
+      "tick_only": {
+        "correct1": 918,
+        "correct5": 970,
+        "correct10": 978,
+        "returned": 984,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.3019674164470096,
+        "extra": 0,
+        "suppressed_returns": 0
+      },
+      "joint_scale": {
+        "correct1": 967,
+        "correct5": 984,
+        "correct10": 984,
+        "returned": 984,
+        "factor10": 0,
+        "wrong_sign": 0,
+        "MARE": 0.08391590083731537,
+        "extra": 0,
+        "suppressed_returns": 0
+      }
+    }
+  },
+  "paired_report_cluster_CIs": [
+    {
+      "cohort": "initial",
+      "baseline": "original",
+      "metric": "correct5",
+      "delta": 1.6591251885369533,
+      "lower": 0.14295160900541348,
+      "upper": 3.928353546513542
+    },
+    {
+      "cohort": "initial",
+      "baseline": "original",
+      "metric": "correct10",
+      "delta": 1.1312217194570136,
+      "lower": 0.07352671244709338,
+      "upper": 3.0705677424836786
+    },
+    {
+      "cohort": "initial",
+      "baseline": "original",
+      "metric": "MARE",
+      "delta": -0.2762745370486201,
+      "lower": -0.6141076361920269,
+      "upper": -0.07234192466292226
+    },
+    {
+      "cohort": "initial",
+      "baseline": "tick_only",
+      "metric": "correct5",
+      "delta": 0.9049773755656109,
+      "lower": 0.07315155268077533,
+      "upper": 2.3176164668891084
+    },
+    {
+      "cohort": "initial",
+      "baseline": "tick_only",
+      "metric": "correct10",
+      "delta": 0.3770739064856712,
+      "lower": 0.0,
+      "upper": 1.0861343474887843
+    },
+    {
+      "cohort": "initial",
+      "baseline": "tick_only",
+      "metric": "MARE",
+      "delta": -0.13406663872967414,
+      "lower": -0.25591904074522237,
+      "upper": -0.05367086300805156
+    },
+    {
+      "cohort": "later",
+      "baseline": "original",
+      "metric": "correct5",
+      "delta": 1.4970059880239521,
+      "lower": 0.2036608080753668,
+      "upper": 3.323895247178508
+    },
+    {
+      "cohort": "later",
+      "baseline": "original",
+      "metric": "correct10",
+      "delta": 0.6986027944111777,
+      "lower": 0.0,
+      "upper": 1.7985971223021577
+    },
+    {
+      "cohort": "later",
+      "baseline": "original",
+      "metric": "MARE",
+      "delta": -0.24244959610541464,
+      "lower": -0.5032891923143321,
+      "upper": -0.06408633400513469
+    },
+    {
+      "cohort": "later",
+      "baseline": "tick_only",
+      "metric": "correct5",
+      "delta": 1.3972055888223553,
+      "lower": 0.20427967959150312,
+      "upper": 3.1675263388937647
+    },
+    {
+      "cohort": "later",
+      "baseline": "tick_only",
+      "metric": "correct10",
+      "delta": 0.5988023952095808,
+      "lower": 0.0,
+      "upper": 1.6393816220093544
+    },
+    {
+      "cohort": "later",
+      "baseline": "tick_only",
+      "metric": "MARE",
+      "delta": -0.21805151560969382,
+      "lower": -0.435842828731057,
+      "upper": -0.06383485397714404
+    }
+  ]
+}

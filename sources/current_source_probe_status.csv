@@ -1,0 +1,5 @@
+public_figure,asset,public_url,archived_sha256,attempt_status,current_hash_equal
+db351_f2,native_image_url,https://www.cdc.gov/nchs/images/databriefs/351-400/db351_fig2.gif,4f382e3565d7e9f6e5171e4f5bd8b5c1aa1a8ff8b6a06ab7b5fbd39316196acc,HTTPError,not_verified
+db351_f2,official_pdf_url,https://www.cdc.gov/nchs/data/databriefs/db351_tables-508.pdf,1ec961ea4436453fceae3478018824d2fd8d86062ef0af99c2deb32fc2c8627c,HTTPError,not_verified
+db551_f1,native_image_url,https://www.cdc.gov/nchs/images/databriefs/551-560/db551-fig1.png?_=26337,4991896ba0c0e92e3cdb16be83555c9f0162c26c0d56232e7c2098bbcdc03abc,HTTPError,not_verified
+db551_f1,official_pdf_url,https://www.cdc.gov/nchs/data/databriefs/db551.pdf,ca7b242fc103cf83ca9a81a63ee9267826e1aebb56d185f08f1c4d5cbd4a3b8b,HTTPError,not_verified

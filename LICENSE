@@ -1,9 +1,9 @@
 MIT License
 
-Copyright (c) 2026 Manuscript authors (identity withheld in anonymous peer-review copy)
+Copyright (c) 2026 Anonymous manuscript authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the original evaluation and verification software in this package and
+of the original author-written chart reader, evaluation and verification software in this package and
 associated documentation files applicable to that software (the "Software"),
 to deal in the Software without restriction, including without limitation
 the rights to use, copy, modify, merge, publish, distribute, sublicense,
@@ -21,9 +21,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-Scope: this licence applies only to the original evaluation/verification
-script verify.py; it does not license the underlying chart reader, raw
-source materials, individual data, aggregate datasets, third-party content,
-dependencies or software not included. It neither grants rights to
-third-party sources nor alters their respective licence terms.
+Scope: original author-written chart reader, numerical verification and visualization scripts actually
+included in this candidate only; not third-party OCR engines or models,
+source data, derivative data, dependencies, or other third-party materials.
+The candidate license is not a public deposit or license of unprovided code.
 

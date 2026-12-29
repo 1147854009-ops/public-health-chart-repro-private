@@ -1,0 +1,7 @@
+path,sha256,bytes,historical_parity
+source/joint_round/mechanisms.py,42dfd1c8b83f524d46e798c1ee4f8bd9b3eede34fd207b74346c32a0250998bc,9260,first and later frozen bytes identical
+source/joint_round/register.py,58ebece79f8c8022902feb2a39fa108ab23279dca872c47b1304cdf55e276ac6,989,first and later frozen bytes identical
+source/publication_round/core.py,8666d922dfca6b121e52381d998ba62fdd38cbe6bdf473c91acdb16fa179d9e5,6725,first and later frozen bytes identical
+source/publication_round/policy.py,4ed67006983663b9de30f32e1424659969a3c07d00467f38c4d5c6ddc500b58e,6307,first and later frozen bytes identical
+source/quantity_round/infer.py,aaea8c36ca75a9298fa9bfed479c219ec9441b3bd1572256dc6e8626d41117b7,8683,first and later frozen bytes identical
+source/quantity_round/ocr_backend.py,35b592aac8937dc3ec0ea2f50facd3a6b2a12842ece29c01138d35a2adc417aa,644,first and later frozen bytes identical

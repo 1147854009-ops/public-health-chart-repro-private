@@ -1,0 +1,5 @@
+claim,code_data,source_license,evidence,gap
+NCHS Tables1-2 Fig3-4,source six modules and replay_frozen_nchs plus primary positional reference and minimized numeric observations,NCHS public aggregate factual data MIT and CC BY4 author outputs,226 charts x3 pre-minimization frozen replay and full primary scores matched,final text-minimization not rerun; all raw imagery not freshly tested
+Fresh raw chart algorithm,download_nchs_rasters.py fetch exact URL SHA and fresh_raster_replay.py author code,CDC official URLs and third-party OCR upstream resources not redistributed,20 charts 60 of 60 arms matched,remaining fresh cases stopped
+Table3 external,external derived per-position errors and flags and OECD figure summaries plus verify_external_positions.py,author-derived errors and flags; third-party source terms,2740 positions 8220 arm rows all seven validated,source-specific raw matching and full OCR not reexecuted and OECD exact per-position residuals absent
+Supplementary experiments,aggregate verification prior records,source-specific metadata and official terms,partial archived evidence only,full supplemental implementation and input sets not included

@@ -1,0 +1,469 @@
+{
+  "cohorts": {
+    "original_351_400": {
+      "screened": 208,
+      "excluded": 82,
+      "eligible": 126,
+      "reports": 41,
+      "withheld": 1,
+      "disclosed": 1326,
+      "common_nonzero": 1308,
+      "screening_reasons": {
+        "excluded_line_or_trend": 59,
+        "eligible_independent_official_numeric_table": 126,
+        "excluded_choropleth": 5,
+        "non_single_linear_unstacked_bar": 8,
+        "logarithmic_numeric_axis": 2,
+        "excluded_stacked": 1,
+        "excluded_pie": 5,
+        "excluded_label_conflict_graph_vs_table": 1,
+        "broken_numeric_axis": 1
+      },
+      "missing": 18,
+      "factor10": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "wrong_sign": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "extra": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "suppressed_returns": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "mare_pct": {
+        "original": 0.5212647062330126,
+        "tick_only": 0.37905680791407237,
+        "joint_scale": 0.24499016918439268
+      },
+      "joint_minus_tick_mare_pp": -0.1340666387296796,
+      "joint_minus_tick_mare_ci95": [
+        -0.2559190407452326,
+        -0.05367086300805553
+      ]
+    },
+    "later_551_581": {
+      "screened": 129,
+      "excluded": 29,
+      "eligible": 100,
+      "reports": 29,
+      "withheld": 1,
+      "disclosed": 1002,
+      "common_nonzero": 984,
+      "screening_reasons": {
+        "Single ordinary linear numerical axis; non-stacked horizontal bar": 21,
+        "Single ordinary linear numerical axis; non-stacked vertical bar": 4,
+        "Line chart": 5,
+        "Single ordinary linear numerical axis; grouped non-stacked vertical bars": 25,
+        "Geographic map": 6,
+        "Stacked bar chart": 2,
+        "ordinary linear horizontal bars": 10,
+        "ordinary linear vertical bars": 14,
+        "grouped linear vertical bars": 22,
+        "stacked bars": 5,
+        "line chart": 7,
+        "dual numerical axes": 1,
+        "logarithmic axis": 2,
+        "map": 1,
+        "grouped linear horizontal bars": 4
+      },
+      "missing": 18,
+      "factor10": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "wrong_sign": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "extra": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "suppressed_returns": {
+        "original": 0,
+        "tick_only": 0,
+        "joint_scale": 0
+      },
+      "mare_pct": {
+        "original": 0.32636549694273004,
+        "tick_only": 0.3019674164470098,
+        "joint_scale": 0.08391590083731275
+      },
+      "joint_minus_tick_mare_pp": -0.21805151560969713,
+      "joint_minus_tick_mare_ci95": [
+        -0.43584282873105706,
+        -0.06383485397714421
+      ],
+      "unique_native_image_sha256": 129,
+      "archived_overlap_count": 0
+    }
+  },
+  "table1": [
+    {
+      "tolerance_pct": 5,
+      "denominator": 1326,
+      "original_count": 1271,
+      "tick_only_count": 1281,
+      "joint_scale_count": 1293,
+      "original_accuracy_pct": 95.85218702865761,
+      "tick_only_accuracy_pct": 96.60633484162896,
+      "joint_scale_accuracy_pct": 97.51131221719457,
+      "joint_minus_original_pp": 1.6591251885369533,
+      "joint_minus_original_ci95": [
+        0.1429516090054135,
+        3.9283535465135424
+      ],
+      "joint_minus_tick_only_pp": 0.9049773755656109,
+      "joint_minus_tick_only_ci95": [
+        0.07315155268077535,
+        2.317616466889108
+      ]
+    },
+    {
+      "tolerance_pct": 10,
+      "denominator": 1326,
+      "original_count": 1291,
+      "tick_only_count": 1301,
+      "joint_scale_count": 1306,
+      "original_accuracy_pct": 97.3604826546003,
+      "tick_only_accuracy_pct": 98.11463046757164,
+      "joint_scale_accuracy_pct": 98.49170437405732,
+      "joint_minus_original_pp": 1.1312217194570136,
+      "joint_minus_original_ci95": [
+        0.07352671244709337,
+        3.070567742483678
+      ],
+      "joint_minus_tick_only_pp": 0.3770739064856712,
+      "joint_minus_tick_only_ci95": [
+        0.0,
+        1.0861343474887846
+      ]
+    }
+  ],
+  "table2": [
+    {
+      "tolerance_pct": 5,
+      "denominator": 1002,
+      "original_count": 969,
+      "tick_only_count": 970,
+      "joint_scale_count": 984,
+      "original_accuracy_pct": 96.7065868263473,
+      "tick_only_accuracy_pct": 96.8063872255489,
+      "joint_scale_accuracy_pct": 98.20359281437126,
+      "joint_minus_original_pp": 1.4970059880239521,
+      "joint_minus_original_ci95": [
+        0.20366080807536677,
+        3.3238952471785086
+      ],
+      "joint_minus_tick_only_pp": 1.3972055888223553,
+      "joint_minus_tick_only_ci95": [
+        0.20427967959150312,
+        3.1675263388937647
+      ]
+    },
+    {
+      "tolerance_pct": 10,
+      "denominator": 1002,
+      "original_count": 977,
+      "tick_only_count": 978,
+      "joint_scale_count": 984,
+      "original_accuracy_pct": 97.50499001996008,
+      "tick_only_accuracy_pct": 97.60479041916167,
+      "joint_scale_accuracy_pct": 98.20359281437126,
+      "joint_minus_original_pp": 0.6986027944111777,
+      "joint_minus_original_ci95": [
+        0.0,
+        1.7985971223021577
+      ],
+      "joint_minus_tick_only_pp": 0.5988023952095808,
+      "joint_minus_tick_only_ci95": [
+        0.0,
+        1.6393816220093542
+      ]
+    }
+  ],
+  "table3": [
+    {
+      "source": "oecd_2025",
+      "reports_or_articles": 1,
+      "figures": 6,
+      "disclosed": 442,
+      "matched_nonzero": 307,
+      "original_correct10": 283,
+      "original_correct5": 273,
+      "ticks_correct10": 295,
+      "ticks_correct5": 285,
+      "joint_correct10": 288,
+      "joint_correct5": 256,
+      "ticks_mare_pct": 2.3568043014142357,
+      "joint_mare_pct": 3.122513990131276,
+      "joint_minus_ticks10_pp": -1.583710407239819
+    },
+    {
+      "source": "scotland_2024",
+      "reports_or_articles": 1,
+      "figures": 21,
+      "disclosed": 278,
+      "matched_nonzero": 275,
+      "original_correct10": 274,
+      "original_correct5": 271,
+      "ticks_correct10": 275,
+      "ticks_correct5": 272,
+      "joint_correct10": 275,
+      "joint_correct5": 273,
+      "ticks_mare_pct": 0.5827998645405289,
+      "joint_mare_pct": 0.4924346766816049,
+      "joint_minus_ticks10_pp": 0.0
+    },
+    {
+      "source": "scotland_2025",
+      "reports_or_articles": 1,
+      "figures": 22,
+      "disclosed": 279,
+      "matched_nonzero": 254,
+      "original_correct10": 248,
+      "original_correct5": 247,
+      "ticks_correct10": 248,
+      "ticks_correct5": 247,
+      "joint_correct10": 253,
+      "joint_correct5": 253,
+      "ticks_mare_pct": 0.7743177747474527,
+      "joint_mare_pct": 0.37252879706880015,
+      "joint_minus_ticks10_pp": 1.7921146953405018
+    },
+    {
+      "source": "canada_2025_2026",
+      "reports_or_articles": 12,
+      "figures": 19,
+      "disclosed": 336,
+      "matched_nonzero": 318,
+      "original_correct10": 306,
+      "original_correct5": 291,
+      "ticks_correct10": 314,
+      "ticks_correct5": 305,
+      "joint_correct10": 314,
+      "joint_correct5": 305,
+      "ticks_mare_pct": 1.006488622968251,
+      "joint_mare_pct": 1.0044550669630223,
+      "joint_minus_ticks10_pp": 0.0
+    },
+    {
+      "source": "wales_2025_2026",
+      "reports_or_articles": 1,
+      "figures": 1,
+      "disclosed": 10,
+      "matched_nonzero": 10,
+      "original_correct10": 10,
+      "original_correct5": 10,
+      "ticks_correct10": 10,
+      "ticks_correct5": 10,
+      "joint_correct10": 10,
+      "joint_correct5": 10,
+      "ticks_mare_pct": 0.19403217567994083,
+      "joint_mare_pct": 0.19403217567994083,
+      "joint_minus_ticks10_pp": 0.0
+    },
+    {
+      "source": "hse_2022_2024",
+      "reports_or_articles": 3,
+      "figures": 104,
+      "disclosed": 988,
+      "matched_nonzero": 925,
+      "original_correct10": 876,
+      "original_correct5": 812,
+      "ticks_correct10": 912,
+      "ticks_correct5": 875,
+      "joint_correct10": 912,
+      "joint_correct5": 875,
+      "ticks_mare_pct": 1.0434325417648138,
+      "joint_mare_pct": 1.0434325417648138,
+      "joint_minus_ticks10_pp": 0.0
+    },
+    {
+      "source": "ukhsa_2024_2026",
+      "reports_or_articles": 3,
+      "figures": 52,
+      "disclosed": 407,
+      "matched_nonzero": 359,
+      "original_correct10": 333,
+      "original_correct5": 310,
+      "ticks_correct10": 336,
+      "ticks_correct5": 319,
+      "joint_correct10": 335,
+      "joint_correct5": 318,
+      "ticks_mare_pct": 5.916878359182149,
+      "joint_mare_pct": 5.891498083744518,
+      "joint_minus_ticks10_pp": -0.2457002457002457
+    }
+  ],
+  "fig3": [
+    {
+      "group": "All figures",
+      "denominator": 1326,
+      "common_matched_nonzero": 1308,
+      "reports": 41,
+      "original_mare_pct": 0.5212647062330126,
+      "ticks_mare_pct": 0.37905680791407237,
+      "joint_mare_pct": 0.24499016918439268,
+      "joint_minus_tick_pp": -0.1340666387296796,
+      "ci95_lower_pp": -0.2559190407452326,
+      "ci95_upper_pp": -0.05367086300805553
+    },
+    {
+      "group": "Vertical",
+      "denominator": 904,
+      "common_matched_nonzero": 894,
+      "reports": 35,
+      "original_mare_pct": 0.586296849561793,
+      "ticks_mare_pct": 0.3889156713968093,
+      "joint_mare_pct": 0.2298204751749521,
+      "joint_minus_tick_pp": -0.15909519622185717,
+      "ci95_lower_pp": -0.33105653698801535,
+      "ci95_upper_pp": -0.043804989993008775
+    },
+    {
+      "group": "Horizontal",
+      "denominator": 422,
+      "common_matched_nonzero": 414,
+      "reports": 20,
+      "original_mare_pct": 0.38083297643608094,
+      "ticks_mare_pct": 0.3577673780745389,
+      "joint_mare_pct": 0.27774791421927164,
+      "joint_minus_tick_pp": -0.08001946385526723,
+      "ci95_lower_pp": -0.1548322424136503,
+      "ci95_upper_pp": -0.02574433920351208
+    },
+    {
+      "group": "3\u201310 values",
+      "denominator": 493,
+      "common_matched_nonzero": 487,
+      "reports": 30,
+      "original_mare_pct": 0.6484408795693144,
+      "ticks_mare_pct": 0.44864637495122456,
+      "joint_mare_pct": 0.36958302314515507,
+      "joint_minus_tick_pp": -0.07906335180606959,
+      "ci95_lower_pp": -0.16458805992263556,
+      "ci95_upper_pp": -0.01671609222161486
+    },
+    {
+      "group": "11\u201322 values",
+      "denominator": 833,
+      "common_matched_nonzero": 821,
+      "reports": 26,
+      "original_mare_pct": 0.44582646455849484,
+      "ticks_mare_pct": 0.33777773465330113,
+      "joint_mare_pct": 0.1710842984427469,
+      "joint_minus_tick_pp": -0.16669343621055427,
+      "ci95_lower_pp": -0.37300210040430576,
+      "ci95_upper_pp": -0.04416978531161284
+    },
+    {
+      "group": "Without Brief 379",
+      "denominator": 1286,
+      "common_matched_nonzero": 1268,
+      "reports": 40,
+      "original_mare_pct": 0.36242186080988475,
+      "ticks_mare_pct": 0.30904473971157476,
+      "joint_mare_pct": 0.22502926688319427,
+      "joint_minus_tick_pp": -0.08401547282838041,
+      "ci95_lower_pp": -0.12977044989733147,
+      "ci95_upper_pp": -0.045043530305831976
+    }
+  ],
+  "fig4_label_counts": [
+    {
+      "cohort": "original_351_400",
+      "tolerance_pct": 1,
+      "newly_within": 49,
+      "crossed_out": 0
+    },
+    {
+      "cohort": "original_351_400",
+      "tolerance_pct": 5,
+      "newly_within": 12,
+      "crossed_out": 0
+    },
+    {
+      "cohort": "original_351_400",
+      "tolerance_pct": 10,
+      "newly_within": 5,
+      "crossed_out": 0
+    },
+    {
+      "cohort": "later_551_581",
+      "tolerance_pct": 1,
+      "newly_within": 49,
+      "crossed_out": 0
+    },
+    {
+      "cohort": "later_551_581",
+      "tolerance_pct": 5,
+      "newly_within": 14,
+      "crossed_out": 0
+    },
+    {
+      "cohort": "later_551_581",
+      "tolerance_pct": 10,
+      "newly_within": 6,
+      "crossed_out": 0
+    }
+  ],
+  "gapfill": [
+    {
+      "arm": "original",
+      "selected_charts": "4",
+      "disclosed": "53",
+      "withheld": "4",
+      "matched_return": "52",
+      "correct10": "50",
+      "withheld_returns": "0",
+      "evidence": "archived independent summary record; not rescored from released position data",
+      "accuracy10_pct": 94.33962264150944
+    },
+    {
+      "arm": "joint_scale",
+      "selected_charts": "4",
+      "disclosed": "53",
+      "withheld": "4",
+      "matched_return": "52",
+      "correct10": "52",
+      "withheld_returns": "0",
+      "evidence": "archived independent summary record; not rescored from released position data",
+      "accuracy10_pct": 98.11320754716981
+    },
+    {
+      "arm": "joint_plus_slot",
+      "selected_charts": "4",
+      "disclosed": "53",
+      "withheld": "4",
+      "matched_return": "",
+      "correct10": "52",
+      "withheld_returns": "1",
+      "evidence": "archived independent summary record; not rescored from released position data",
+      "accuracy10_pct": 98.11320754716981
+    }
+  ],
+  "limitations": {
+    "Tables 1 and 2": "numeric recomputation from report aggregates and paired differences; primary intervals touch zero",
+    "Table 3": "frozen source-level aggregates reformatted and arithmetic checked",
+    "Fig 3": "numeric recomputation from each report/stratum sum",
+    "Fig 4 A/B": "exact unlinked marginal error frequencies and empirical curve vertices; no paired or position-level predictions; curve rebuilt as data, no image panel style check",
+    "Fig 4 C/D": "paired gains/losses from supplied aggregate band table",
+    "Gap-fill": "historical independent summary consistency; not released per-position source",
+    "End-to-end": "not verified publicly; underlying chart reader, reference mapping and raw output not released"
+  },
+  "checks": 146
+}
